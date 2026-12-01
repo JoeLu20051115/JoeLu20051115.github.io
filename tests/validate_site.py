@@ -57,7 +57,8 @@ def main():
         "SpikeOPD",
         "LOGIV",
         "AAAI 2027",
-        "Passed Phase 1",
+        "AAAI 2027 · Accepted",
+        "ICLR 2027 · Submitted · Review scores: 3/3/3",
         "https://arxiv.org/abs/2608.27857",
         "ICRA 2027",
         "ICLR 2027",
@@ -79,6 +80,9 @@ def main():
         "assets/Enqiao_Lu_CV.pdf",
     )
     forbidden = (
+        "Passed Phase 1",
+        "AAAI 2027 Submission",
+        "AAAI 2027 · Submitted",
         "3.88/4.00",
         "Big Energy Technology",
         "Big Data Technology",
