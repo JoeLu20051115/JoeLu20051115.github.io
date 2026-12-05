@@ -3,13 +3,21 @@
     {
       "id": "spikeopd",
       "title": "SpikeOPD: Stable On-Policy Distillation for Autoregressive Spiking Language Models",
-      "source": "Exact overview image supplied by user on 2026-12-05",
-      "dimensions": [
-        832,
-        320
+      "source": "Original vector overview.pdf matching the user-approved overview image",
+      "processing": "Trimmed white margins from original PDF, preserving its vector artwork; SVG exported directly with glyph paths for browser display. No diagram elements redrawn.",
+      "asset": "assets/papers/spikeopd-overview.svg",
+      "pdf": "assets/papers/spikeopd-overview.pdf",
+      "page": 1,
+      "crop_pdf_points": [
+        25.5,
+        5.0,
+        1505.5,
+        575.0
       ],
-      "processing": "Original user-supplied PNG copied byte-for-byte; no redrawing, cropping or alterations.",
-      "asset": "assets/papers/spikeopd-overview.png"
+      "size_pt": [
+        1480.0,
+        570.0
+      ]
     },
     {
       "id": "career",
@@ -17,11 +25,19 @@
       "source": "ICLR27_CAREER_revised.pdf",
       "page": 3,
       "figure": "Figure 2",
-      "dimensions": [
-        2201,
-        1232
+      "processing": "Trimmed white margins from original PDF, preserving its vector artwork; SVG exported directly with glyph paths for browser display. No diagram elements redrawn.",
+      "asset": "assets/papers/career-main.svg",
+      "pdf": "assets/papers/career-main.pdf",
+      "crop_pdf_points": [
+        107.5,
+        81.69999694824219,
+        504.5,
+        302.70001220703125
       ],
-      "processing": "Rendered directly from source PDF at high resolution; cropped white margins and manuscript caption only. No diagram content recreated or altered."
+      "size_pt": [
+        397.0,
+        221.00001525878906
+      ]
     },
     {
       "id": "logiv-workshop",
@@ -29,23 +45,39 @@
       "source": "27_LOGIV_Logic_Graph_Inference.pdf",
       "page": 4,
       "figure": "Figure 1",
-      "dimensions": [
-        1801,
-        1626
+      "processing": "Trimmed white margins from original PDF, preserving its vector artwork; SVG exported directly with glyph paths for browser display. No diagram elements redrawn.",
+      "asset": "assets/papers/logiv-workshop.svg",
+      "pdf": "assets/papers/logiv-workshop.pdf",
+      "crop_pdf_points": [
+        60.0,
+        172.6999969482422,
+        286.5,
+        377.70001220703125
       ],
-      "processing": "Rendered directly from source PDF at high resolution; cropped white margins and manuscript caption only. No diagram content recreated or altered."
+      "size_pt": [
+        226.5,
+        205.00001525878906
+      ]
     },
     {
       "id": "logiv",
       "title": "LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks",
-      "source": "https://enqiao-lu.github.io/logiv-project/assets/method.webp",
+      "source": "https://arxiv.org/pdf/2610.40016",
       "page": 5,
       "figure": "Figure 3",
-      "dimensions": [
-        2200,
-        1255
+      "processing": "Trimmed white margins from original PDF, preserving its vector artwork; SVG exported directly with glyph paths for browser display. No diagram elements redrawn.",
+      "asset": "assets/papers/logiv-main.svg",
+      "pdf": "assets/papers/logiv-main.pdf",
+      "crop_pdf_points": [
+        70.0,
+        53.0,
+        541.0,
+        329.5
       ],
-      "processing": "Downloaded original published project asset without content changes; PNG is a lossless format conversion."
+      "size_pt": [
+        471.0,
+        276.5
+      ]
     }
   ],
   "logos": [
