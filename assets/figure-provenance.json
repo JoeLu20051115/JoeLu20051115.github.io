@@ -3,14 +3,13 @@
     {
       "id": "spikeopd",
       "title": "SpikeOPD: Stable On-Policy Distillation for Autoregressive Spiking Language Models",
-      "source": "SpikeOPD_AAAI27_updated.pdf",
-      "page": 1,
-      "figure": "Figure 1",
+      "source": "Exact overview image supplied by user on 2026-12-05",
       "dimensions": [
-        1801,
-        1138
+        832,
+        320
       ],
-      "processing": "Rendered directly from source PDF at high resolution; cropped white margins and manuscript caption only. No diagram content recreated or altered."
+      "processing": "Original user-supplied PNG copied byte-for-byte; no redrawing, cropping or alterations.",
+      "asset": "assets/papers/spikeopd-overview.png"
     },
     {
       "id": "career",
@@ -76,5 +75,10 @@
   "mascot": {
     "source": "Original illustration generated with built-in imagegen",
     "prompt": "One black-and-white border collie puppy, white forehead blaze and fluffy chest, half-flopped black ears, long fluffy white-tipped tail, sky-blue bandana, happy hopping pose, clean flat cartoon, transparent background, no text."
+  },
+  "background": {
+    "asset": "assets/campus-background.jpg",
+    "source": "User-supplied waterfront tree photograph",
+    "processing": "Original image unchanged; 90% pale CSS overlay at render time."
   }
 }

@@ -4,7 +4,9 @@ Personal academic website for Enqiao Lu, a Computer Science and Technology under
 
 Live site: <https://joelu20051115.github.io/>
 
-December 2026 redesign follows the composition of https://sp4595.github.io/: fixed navigation, sticky profile, simple section rules, and publication main figures beside their descriptions. The pale blue background and original black-and-white border collie are intentional additions. The collie travels up/down with reading progress and hops while scrolling. Reduced-motion preferences disable hopping and smooth transitions. Mobile uses a small right-hand mascot rail so it does not cover text or contact links.
+Background: user-supplied waterfront tree photograph (`assets/campus-background.jpg`), rendered with a 90% pale blue/white CSS overlay for readable text. The original photograph is unchanged.
+
+December 2026 redesign follows the composition of https://sp4595.github.io/: fixed navigation, sticky profile and simple section rules. Each publication has its own full-width main figure below its title, authors and links. SpikeOPD uses the exact overview image supplied by the user on December 5. The original black-and-white border collie hops above section and paper headings and moves to other visible headings as the reader scrolls. Reduced-motion preferences disable hopping and smooth transitions.
 
 All four papers use their actual manuscript/project figures. Click any figure to open the full-resolution image. No build tools or third-party runtime requests are needed. Run `python -m http.server 8796` to preview and `python tests/validate_site.py` to check content, anchors and local assets.
 

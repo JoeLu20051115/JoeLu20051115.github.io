@@ -23,15 +23,26 @@ const collie = document.querySelector('.scroll-collie');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const navLinks = document.querySelectorAll('.navigation a[href^="#"]');
 const sections = Array.from(document.querySelectorAll('main > section'));
+const headingPerches = Array.from(document.querySelectorAll('main h2, .paper-text h3'));
+let landingHeading = headingPerches[0];
 let previousScroll = window.scrollY;
 let queued = false;
 let stopHop;
 function updateCollie() {
   const scroll = window.scrollY;
-  const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-  const progress = Math.max(0, Math.min(1, scroll / maxScroll));
-  const travel = Math.max(0, window.innerHeight - collie.offsetTop - collie.offsetHeight - 24);
-  collie.style.transform = `translateY(${Math.round(progress * travel)}px)`;
+  const headroom = 61 + collie.offsetHeight;
+  const visibleHeading = headingPerches.find(heading => {
+    const top = heading.getBoundingClientRect().top;
+    return top >= headroom && top < window.innerHeight - 12;
+  });
+  if (visibleHeading) landingHeading = visibleHeading;
+  const textRange = document.createRange();
+  textRange.selectNodeContents(landingHeading);
+  const title = textRange.getClientRects()[0] || landingHeading.getBoundingClientRect();
+  const x = Math.max(12, Math.min(window.innerWidth - collie.offsetWidth - 12,
+    title.left + Math.max(0, title.width * .65 - collie.offsetWidth / 2)));
+  const y = title.top + scroll - collie.offsetHeight + 7;
+  collie.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px)`;
   if (Math.abs(scroll - previousScroll) > 1 && !reducedMotion.matches) {
     collie.classList.toggle('is-up', scroll < previousScroll);
     collie.classList.add('is-hopping');
