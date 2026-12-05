@@ -78,6 +78,25 @@
         471.0,
         276.5
       ]
+    },
+    {
+      "id": "patent",
+      "title": "Deepfake Detection Method, Device, and Medium Based on Vision-Language Models",
+      "source": "User-supplied CVPR111.pdf",
+      "page": 1,
+      "processing": "Cropped outer white margins from original PDF. Preserved vector artwork and original embedded images; SVG exported with glyph paths for browser display. PDF stored with ASCII-encoded streams without changing rendered content.",
+      "asset": "assets/papers/patent-deepfake.svg",
+      "pdf": "assets/papers/patent-deepfake.pdf",
+      "crop_pdf_points": [
+        11.5,
+        5.5,
+        975.5,
+        402.0
+      ],
+      "size_pt": [
+        964.0,
+        396.5
+      ]
     }
   ],
   "logos": [
