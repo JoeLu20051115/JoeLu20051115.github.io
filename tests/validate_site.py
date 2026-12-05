@@ -68,6 +68,7 @@ def main():
         "Enqiao Lu, Muqing Jian, Yiwei Fu, Xiao Luo.",
         "ICML 2026 SCALE Workshop",
         "CN121982334B",
+        "https://patents.google.com/patent/CN121982334B/en",
         "ZL 2026 1 0450001.9",
         "Granted Jun. 5, 2026",
         "Zhang Xueyi, Haizhou Li, Lu Enqiao, Gao Sihan, Sun Jialu, Cai Siqi.",
@@ -75,11 +76,11 @@ def main():
         "Class B (2024-2025)",
         "Guangdong Provincial First Prize",
         "159-5715-1440",
-        "85556560",
         "Multimodal large language models",
         "assets/Enqiao_Lu_CV.pdf",
     )
     forbidden = (
+        "85556560",
         "Passed Phase 1",
         "AAAI 2027 Submission",
         "AAAI 2027 · Submitted",
