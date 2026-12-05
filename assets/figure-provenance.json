@@ -1,0 +1,80 @@
+{
+  "figures": [
+    {
+      "id": "spikeopd",
+      "title": "SpikeOPD: Stable On-Policy Distillation for Autoregressive Spiking Language Models",
+      "source": "SpikeOPD_AAAI27_updated.pdf",
+      "page": 1,
+      "figure": "Figure 1",
+      "dimensions": [
+        1801,
+        1138
+      ],
+      "processing": "Rendered directly from source PDF at high resolution; cropped white margins and manuscript caption only. No diagram content recreated or altered."
+    },
+    {
+      "id": "career",
+      "title": "When is seeing enough? Cross-granularity evidence search with sufficiency verification for high-resolution understanding",
+      "source": "ICLR27_CAREER_revised.pdf",
+      "page": 3,
+      "figure": "Figure 2",
+      "dimensions": [
+        2201,
+        1232
+      ],
+      "processing": "Rendered directly from source PDF at high resolution; cropped white margins and manuscript caption only. No diagram content recreated or altered."
+    },
+    {
+      "id": "logiv-workshop",
+      "title": "LOGIV: Logic-Graph Inference with VAL-Verification for Long-Horizon Robotic Manipulation",
+      "source": "27_LOGIV_Logic_Graph_Inference.pdf",
+      "page": 4,
+      "figure": "Figure 1",
+      "dimensions": [
+        1801,
+        1626
+      ],
+      "processing": "Rendered directly from source PDF at high resolution; cropped white margins and manuscript caption only. No diagram content recreated or altered."
+    },
+    {
+      "id": "logiv",
+      "title": "LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks",
+      "source": "https://enqiao-lu.github.io/logiv-project/assets/method.webp",
+      "page": 5,
+      "figure": "Figure 3",
+      "dimensions": [
+        2200,
+        1255
+      ],
+      "processing": "Downloaded original published project asset without content changes; PNG is a lossless format conversion."
+    }
+  ],
+  "logos": [
+    {
+      "name": "astar.png",
+      "source": "https://enqiao-lu.github.io/logiv-project/assets/logo-astar.png"
+    },
+    {
+      "name": "cuhksz.png",
+      "source": "https://sp4595.github.io/images/cuhk.png"
+    },
+    {
+      "name": "ntu.png",
+      "source": "https://sp4595.github.io/images/ntu_single.png"
+    },
+    {
+      "name": "nus.png",
+      "source": "https://enqiao-lu.github.io/logiv-project/assets/logo-nus.png"
+    },
+    {
+      "name": "tsinghua.png",
+      "source": "https://enqiao-lu.github.io/logiv-project/assets/logo-tsinghua.png"
+    }
+  ],
+  "layout": "https://sp4595.github.io/ — AcadHomepage (MIT, copyright Yi Ren, 2022)",
+  "icons": "Font Awesome Free 6.4.0; CC BY 4.0; original SVGs with bundled license",
+  "mascot": {
+    "source": "Original illustration generated with built-in imagegen",
+    "prompt": "One black-and-white border collie puppy, white forehead blaze and fluffy chest, half-flopped black ears, long fluffy white-tipped tail, sky-blue bandana, happy hopping pose, clean flat cartoon, transparent background, no text."
+  }
+}

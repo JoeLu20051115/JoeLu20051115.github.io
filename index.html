@@ -1,316 +1,143 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Enqiao Lu is a Computer Science and Technology undergraduate at CUHK-Shenzhen. Research interests: embodied AI, LLM post-training, reinforcement learning, and multimodal large language models.">
-    <meta name="keywords" content="Enqiao Lu, CUHK-Shenzhen, NTU, A*STAR, embodied AI, LLM post-training, reinforcement learning, multimodal large language models">
-    <meta name="author" content="Enqiao Lu">
-    <meta property="og:title" content="Enqiao Lu | Embodied AI & LLM Post-training">
-    <meta property="og:description" content="Embodied AI, LLM post-training, reinforcement learning, and multimodal large language models.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://joelu20051115.github.io/">
-    <title>Enqiao Lu | Embodied AI & LLM Post-training</title>
-    <link rel="icon" type="image/png" href="profile.png?v=20261101-d30c7537">
-    <link rel="stylesheet" href="styles.css?v=20261015">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Enqiao Lu, Computer Science undergraduate at CUHK-Shenzhen. Research in embodied AI, LLM/MLLM and post-training (OPD/RL).">
+  <meta name="author" content="Enqiao Lu">
+  <meta property="og:title" content="Enqiao Lu — Homepage">
+  <meta property="og:description" content="Embodied AI · LLM/MLLM · Post-training (OPD/RL)">
+  <meta property="og:image" content="https://joelu20051115.github.io/profile.png">
+  <meta property="og:url" content="https://joelu20051115.github.io/">
+  <meta property="og:type" content="website">
+  <title>Enqiao Lu — Homepage</title>
+  <link rel="icon" href="profile.png" type="image/png">
+  <link rel="stylesheet" href="styles.css?v=20261205">
+  <script src="script.js?v=20261205" defer></script>
 </head>
-<body>
-    <nav class="navbar" aria-label="Primary navigation">
-        <div class="container nav-container">
-            <a href="#" class="nav-logo" aria-label="Back to top">EL</a>
-            <div class="nav-links" id="primary-navigation">
-                <a href="#about" class="nav-link">About</a>
-                <a href="#education" class="nav-link">Education</a>
-                <a href="#research" class="nav-link">Research</a>
-                <a href="#publications" class="nav-link">Publications</a>
-                <a href="#awards" class="nav-link">Awards</a>
-                <a href="#skills" class="nav-link">Skills</a>
-            </div>
-            <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
+<body id="top">
+  <a class="skip-link" href="#about">Skip to content</a>
+  <header class="masthead">
+    <nav class="navigation" aria-label="Primary navigation">
+      <a class="home-link" href="#top">Homepage</a>
+      <a href="#about">About Me</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="more-navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="more-navigation" id="more-navigation">
+        <a href="#awards">Honors and Awards</a>
+        <a href="#education">Educations</a>
+        <a href="#research">Research & Internships</a>
+        <a href="assets/Enqiao_Lu_CV.pdf" download>CV</a>
+      </div>
     </nav>
-
-    <main>
-        <section id="about" class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <div class="hero-text">
-                        <p class="hero-greeting">Hello, I'm</p>
-                        <h1 class="hero-name">Enqiao Lu</h1>
-                        <h2 class="hero-title">Embodied AI, LLM Post-training & Reinforcement Learning</h2>
-                        <p class="hero-affiliation">Computer Science and Technology · School of Data Science, CUHK-Shenzhen</p>
-                        <p class="hero-quote">"Do the hard but right thing."</p>
-                        <div class="hero-contact">
-                            <a href="mailto:124090411@link.cuhk.edu.cn" class="contact-btn">
-                                <i class="fas fa-envelope" aria-hidden="true"></i>
-                                Get in Touch
-                            </a>
-                            <a href="assets/Enqiao_Lu_CV.pdf" class="contact-btn contact-btn-secondary" download>
-                                <i class="fas fa-file-arrow-down" aria-hidden="true"></i>
-                                Download CV
-                            </a>
-                        </div>
-                    </div>
-                    <div class="hero-image">
-                        <div class="avatar-container">
-                            <img src="profile.png?v=20261101-d30c7537" alt="Portrait of Enqiao Lu" class="avatar">
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="scroll-indicator" aria-hidden="true">
-                <i class="fas fa-chevron-down"></i>
-            </div>
-        </section>
-
-        <section id="education" class="section">
-            <div class="container">
-                <h2 class="section-title">Education</h2>
-                <div class="education-card">
-                    <div class="education-header">
-                        <div class="education-info">
-                            <h3>The Chinese University of Hong Kong, Shenzhen (CUHK-SZ)</h3>
-                            <p class="education-location">Shenzhen, China</p>
-                        </div>
-                        <div class="education-period">
-                            <span class="education-date">Sept. 2024 - June 2028 (Expected)</span>
-                        </div>
-                    </div>
-                    <p class="education-degree">Undergraduate Student · Computer Science and Technology · School of Data Science</p>
-                    <div class="education-details">
-                        <div class="education-highlight">
-                            <i class="fas fa-graduation-cap" aria-hidden="true"></i>
-                            <span style="color: #c63f46;">Cumulative GPA: <strong>3.9/4.0</strong> (Rank: <strong>12/580 · Top 2%</strong>)</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="education-card">
-                    <div class="education-header">
-                        <div class="education-info">
-                            <h3>Nanyang Technological University (NTU)</h3>
-                            <p class="education-location">Singapore</p>
-                        </div>
-                        <div class="education-period">
-                            <span class="education-date">Aug. 2026 - Dec. 2026</span>
-                        </div>
-                    </div>
-                    <p class="education-degree">Exchange Student</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="research" class="section section-dark">
-            <div class="container">
-                <h2 class="section-title">Research & Internship Experience</h2>
-
-                <div class="research-card">
-                    <div class="research-header">
-                        <div class="research-info">
-                            <h3>Tsinghua</h3>
-                            <p class="research-institution">Research Intern · Tsinghua University</p>
-                            <p class="research-advisor">Advisor: Prof. Xiu Li</p>
-                        </div>
-                        <span class="research-period">Nov. 2026 - Present · Shenzhen</span>
-                    </div>
-                </div>
-
-                <div class="research-card">
-                    <div class="research-header">
-                        <div class="research-info">
-                            <h3>NUS</h3>
-                            <p class="research-institution">Research Assistant · HPC-AI Lab, National University of Singapore (NUS)</p>
-                            <p class="research-advisor">Advisor: Prof. Yang You</p>
-                        </div>
-                        <span class="research-period">Jan. 2026 - Dec. 2026 · Singapore</span>
-                    </div>
-                </div>
-
-                <div class="research-card">
-                    <div class="research-header">
-                        <div class="research-info">
-                            <h3>A*STAR</h3>
-                            <p class="research-institution">Research Intern · A*STAR, Centre for Frontier AI Research (CFAR)</p>
-                            <p class="research-advisor">Mentor: Dr. Xingrui Yu</p>
-                        </div>
-                        <span class="research-period">Summer 2026 · Singapore</span>
-                    </div>
-                </div>
-
-                <div class="research-card">
-                    <div class="research-header">
-                        <div class="research-info">
-                            <h3>CUHKSZ</h3>
-                            <p class="research-institution">Undergraduate Research Fellow (URA) · Shenzhen Key Laboratory of Cross-modal Cognitive Computing (C3 Lab), CUHK-SZ</p>
-                            <p class="research-advisor">Advisor: Prof. Haizhou Li</p>
-                        </div>
-                        <span class="research-period">Jun. 2025 - Dec. 2025 · Shenzhen</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="publications" class="section">
-            <div class="container">
-                <h2 class="section-title">Publications & Patent (Selected)</h2>
-
-                <div class="publication-card">
-                    <div class="publication-header">
-                        <span class="publication-tag">First Author</span>
-                        <span class="publication-date">AAAI 2027 · Accepted</span>
-                    </div>
-                    <h3 class="publication-journal">AAAI 2027</h3>
-                    <p class="publication-title">1. SpikeOPD: Stable On-Policy Distillation for Autoregressive Spiking Language Models</p>
-                    <p class="publication-meta">Enqiao Lu, Muqing Jian, Xingrui Yu*, Yiwei Fu, Zhenglin Wan, Pengfei Zhou, Wangbo Zhao, Xueyi Zhang, Yang You, Ivor Tsang.</p>
-                    <p class="publication-meta"><a href="https://arxiv.org/abs/2608.27857">arXiv:2608.27857</a></p>
-                </div>
-
-                <div class="publication-card">
-                    <div class="publication-header">
-                        <span class="publication-tag">First Author</span>
-                        <span class="publication-date">ICRA 2027 · Submitted</span>
-                    </div>
-                    <h3 class="publication-journal">ICRA 2027 Submission</h3>
-                    <p class="publication-title">2. LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks</p>
-                    <p class="publication-meta">Enqiao Lu, Yuxiang Xie, Xingrui Yu*, Yuyang Wang, Yipeng Gu, Zhenglin Wan, Pengfei Zhou, Wangbo Zhao, Yang You, Yuxiang Gao, Ivor Tsang.</p>
-                    <p class="publication-meta"><a href="https://arxiv.org/abs/2610.40016">arXiv:2610.40016</a></p>
-                </div>
-
-                <div class="publication-card">
-                    <div class="publication-header">
-                        <span class="publication-tag">First Author</span>
-                        <span class="publication-date">ICLR 2027 · Submitted · Review scores: 3/3/3</span>
-                    </div>
-                    <h3 class="publication-journal">ICLR 2027 Submission</h3>
-                    <p class="publication-title">3. When is seeing enough? Cross-granularity evidence search with Sufficiency verification for High-resolution understanding</p>
-                    <p class="publication-meta">Enqiao Lu, Muqing Jian, Yiwei Fu, Xiao Luo.</p>
-                </div>
-
-                <div class="publication-card">
-                    <div class="publication-header">
-                        <span class="publication-tag">First Author</span>
-                        <span class="publication-date">Accepted at ICML 2026 Workshop (SCALE).</span>
-                    </div>
-                    <h3 class="publication-journal">ICML 2026 Workshop (SCALE)</h3>
-                    <p class="publication-title">4. LOGIV: Logic-Graph Inference with VAL-Verification for Long-Horizon Robotic Manipulation</p>
-                </div>
-
-                <div class="publication-card">
-                    <div class="publication-header">
-                        <span class="publication-tag patent">Granted Patent</span>
-                        <span class="publication-date">Granted Jun. 5, 2026</span>
-                    </div>
-                    <h3 class="publication-journal">Chinese Invention Patent · <a href="https://patents.google.com/patent/CN121982334B/en">CN121982334B</a></h3>
-                    <p class="publication-title">5. Deepfake Detection Method, Device, and Medium Based on Vision-Language Models</p>
-                    <p class="publication-meta">Zhang Xueyi, Haizhou Li, Lu Enqiao, Gao Sihan, Sun Jialu, Cai Siqi.</p>
-                    <p class="publication-meta">Patent No. ZL 2026 1 0450001.9</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="awards" class="section section-dark">
-            <div class="container">
-                <h2 class="section-title">Honors & Awards</h2>
-                <div class="awards-grid">
-                    <div class="award-card">
-                        <div class="award-icon"><i class="fas fa-trophy" aria-hidden="true"></i></div>
-                        <h3>Meritorious Winner (M Award), COMAP Mathematical Contest in Modeling (MCM)</h3>
-                        <p class="award-year">2026</p>
-                        <p class="award-institution">International</p>
-                    </div>
-                    <div class="award-card">
-                        <div class="award-icon"><i class="fas fa-medal" aria-hidden="true"></i></div>
-                        <h3>Academic Performance Scholarship, Class B (2025-2026)</h3>
-                        <p class="award-year">2026</p>
-                        <p class="award-institution">CUHK-Shenzhen</p>
-                    </div>
-                    <div class="award-card">
-                        <div class="award-icon"><i class="fas fa-star" aria-hidden="true"></i></div>
-                        <h3>Dean's List</h3>
-                        <p class="award-year">2026</p>
-                        <p class="award-institution">School of Data Science · Top 5%</p>
-                    </div>
-                    <div class="award-card">
-                        <div class="award-icon"><i class="fas fa-medal" aria-hidden="true"></i></div>
-                        <h3>Academic Performance Scholarship, Class B (2024-2025)</h3>
-                        <p class="award-year">2025</p>
-                        <p class="award-institution">CUHK-Shenzhen</p>
-                    </div>
-                    <div class="award-card">
-                        <div class="award-icon"><i class="fas fa-certificate" aria-hidden="true"></i></div>
-                        <h3>Undergraduate Research Award, URA Scholarship</h3>
-                        <p class="award-year">2025</p>
-                        <p class="award-institution">CUHK-Shenzhen · Outstanding research potential</p>
-                    </div>
-                    <div class="award-card">
-                        <div class="award-icon"><i class="fas fa-star" aria-hidden="true"></i></div>
-                        <h3>Dean's List</h3>
-                        <p class="award-year">2025</p>
-                        <p class="award-institution">School of Data Science · Top 5%</p>
-                    </div>
-                    <div class="award-card">
-                        <div class="award-icon"><i class="fas fa-award" aria-hidden="true"></i></div>
-                        <h3>National Second Prize & Guangdong Provincial First Prize, Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)</h3>
-                        <p class="award-year">2025</p>
-                        <p class="award-institution">National / Provincial</p>
-                    </div>
-                    <div class="award-card">
-                        <div class="award-icon"><i class="fas fa-ribbon" aria-hidden="true"></i></div>
-                        <h3>Third Prize, GBA Information Programming Contest</h3>
-                        <p class="award-year">2025</p>
-                        <p class="award-institution">Regional · Track A</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="section">
-            <div class="container">
-                <h2 class="section-title">Research Interests & Technical Skills</h2>
-                <div class="skills-container">
-                    <div class="skill-category">
-                        <h3><i class="fas fa-brain" aria-hidden="true"></i> LLM Post-training & Reinforcement Learning</h3>
-                        <p>LLM post-training; Reinforcement Learning</p>
-                    </div>
-                    <div class="skill-category">
-                        <h3><i class="fas fa-diagram-project" aria-hidden="true"></i> Embodied & Multimodal AI</h3>
-                        <p>Embodied AI; Multimodal large language models</p>
-                    </div>
-                    <div class="skill-category">
-                        <h3><i class="fas fa-code" aria-hidden="true"></i> Programming & Tools</h3>
-                        <p>Python, PyTorch, Linux, Git, LaTeX</p>
-                    </div>
-                </div>
-                <div class="purpose-card">
-                    <h3><i class="fas fa-bullseye" aria-hidden="true"></i> Research Focus</h3>
-                    <p>① Embodied Intelligent; &nbsp;② LLM/MLLM; &nbsp;③ post training (OPD/RL)</p>
-                </div>
-            </div>
-        </section>
+  </header>
+  <div class="layout">
+    <aside class="profile" aria-label="Profile and contact">
+      <img class="avatar" src="profile.png" alt="Enqiao Lu" width="175" height="175">
+      <div class="profile-bio">
+        <h1>Enqiao Lu</h1>
+        <p>Undergraduate Student<br>The Chinese University of Hong Kong, Shenzhen.</p>
+        <p class="motto">Do the hard but right thing.</p>
+      </div>
+      <ul class="profile-links">
+        <li class="location"><img class="icon" src="assets/icons/location.svg" alt="" width="16" height="16"><span>Shenzhen, China</span></li>
+        <li><a href="mailto:124090411@link.cuhk.edu.cn" aria-label="Email Enqiao Lu" title="124090411@link.cuhk.edu.cn"><img class="icon" src="assets/icons/mail.svg" alt="" width="16" height="16"><span>Email</span></a></li>
+        <li><a href="https://github.com/Enqiao-Lu" aria-label="GitHub" title="GitHub"><img class="icon" src="assets/icons/github.svg" alt="" width="16" height="16"><span>GitHub</span></a></li>
+        <li><a href="assets/Enqiao_Lu_CV.pdf" download aria-label="Download CV" title="Download CV"><img class="icon" src="assets/icons/file.svg" alt="" width="16" height="16"><span>Curriculum Vitae</span></a></li>
+        <li class="phone"><a href="tel:+8615957151440"><img class="icon" src="assets/icons/phone.svg" alt="" width="16" height="16"><span>(+86) 159-5715-1440</span></a></li>
+      </ul>
+    </aside>
+    <main id="main-content">
+      <section id="about">
+        <h2>🎓 About Me</h2>
+        <p>I am an undergraduate student in <strong>Computer Science and Technology</strong> at the School of Data Science, <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a>. My cumulative GPA is <strong class="highlight-red">3.9/4.0 (Rank: 12/580 · Top 2%)</strong>. I am also an exchange student at <a href="https://www.ntu.edu.sg/">Nanyang Technological University</a>.</p>
+        <p>My research focuses on <strong>embodied AI</strong>, <strong>LLM/MLLM</strong>, and <strong>post-training</strong>, including on-policy distillation and reinforcement learning. I have conducted research at CUHK-Shenzhen, the National University of Singapore and A*STAR, and am currently a research intern at Tsinghua University.</p>
+        <p class="research-interests">① Embodied Intelligent; &nbsp;② LLM/MLLM; &nbsp;③ post training (OPD/RL)</p>
+        <p class="tools"><strong>Tools:</strong> Python, PyTorch, Linux, Git, LaTeX</p>
+      </section>
+      <section id="news">
+        <h2>🔥 News</h2>
+        <ul class="news-list">
+          <li><span class="news-year">2026:</span> 🎉 <strong>SpikeOPD</strong> has been <span class="highlight-pink">accepted at AAAI 2027</span>!</li>
+          <li><span class="news-year">2026:</span> 📰 Our work <strong>LOGIV</strong> was <a class="press-link" href="https://mp.weixin.qq.com/s/QtNtKt_vlgVs9GoNSgU_sQ">featured in Jiqizhixin (机器之心)</a>.</li>
+          <li><span class="news-year">2026:</span> 🎉 <strong>LOGIV</strong> was <span class="highlight-pink">accepted at ICML 2026 Workshop (SCALE)</span>.</li>
+          <li><span class="news-year">2026:</span> 🏆 Received the MCM <strong>Meritorious Winner (M Award)</strong>.</li>
+        </ul>
+      </section>
+      <section id="publications">
+        <h2>📝 Publications &amp; Patent (Selected)</h2>
+        <article class="paper-box" id="spikeopd">
+          <a class="paper-image-link" href="assets/papers/spikeopd.webp" target="_blank" rel="noopener" aria-label="View SpikeOPD main figure at full size"><span class="badge">AAAI 2027</span><img class="paper-figure" src="assets/papers/spikeopd.webp" alt="SpikeOPD main figure: stable on-policy distillation for autoregressive spiking language models" width="1801" height="1138"></a>
+          <div class="paper-text">
+            <h3><a href="https://arxiv.org/abs/2608.27857">1. SpikeOPD: Stable On-Policy Distillation for Autoregressive Spiking Language Models</a></h3>
+            <p class="authors"><strong>Enqiao Lu</strong>, Muqing Jian, Xingrui Yu*, Yiwei Fu, Zhenglin Wan, Pengfei Zhou, Wangbo Zhao, Xueyi Zhang, Yang You, Ivor Tsang.</p>
+            <p class="paper-status highlight-pink">AAAI 2027 · Accepted</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2608.27857">arXiv:2608.27857</a><span>·</span><a href="https://github.com/Enqiao-Lu/SpikeOPD">Code</a><span class="first-author">First Author</span></p>
+          </div>
+        </article>
+        <article class="paper-box" id="logiv">
+          <a class="paper-image-link" href="assets/papers/logiv.webp" target="_blank" rel="noopener" aria-label="View LOGIV main figure at full size"><span class="badge">ICRA 2027 Submission</span><img class="paper-figure" src="assets/papers/logiv.webp" alt="LOGIV framework for graph-verified execution and causal local repair in long-horizon robot tasks" width="2200" height="1255" loading="lazy"></a>
+          <div class="paper-text">
+            <h3><a href="https://arxiv.org/abs/2610.40016">2. LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks</a></h3>
+            <p class="authors"><strong>Enqiao Lu</strong>, Yuxiang Xie, Xingrui Yu*, Yuyang Wang, Yipeng Gu, Zhenglin Wan, Pengfei Zhou, Wangbo Zhao, Yang You, Yuxiang Gao, Ivor Tsang.</p>
+            <p class="paper-status">Submitted to ICRA 2027</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2610.40016">arXiv:2610.40016</a><span>·</span><a href="https://enqiao-lu.github.io/logiv-project/">Project</a><span>·</span><a href="https://github.com/Enqiao-Lu/LOGIV">Code</a><span class="first-author">First Author</span></p>
+            <p><a class="press-link" href="https://mp.weixin.qq.com/s/QtNtKt_vlgVs9GoNSgU_sQ">Featured in Jiqizhixin · 被机器之心报道 ↗</a></p>
+          </div>
+        </article>
+        <article class="paper-box" id="career">
+          <a class="paper-image-link" href="assets/papers/career.webp" target="_blank" rel="noopener" aria-label="View CAREER main figure at full size"><span class="badge">ICLR 2027 Submission</span><img class="paper-figure" src="assets/papers/career.webp" alt="CAREER framework: cross-granularity evidence search with sufficiency verification for high-resolution understanding" width="2201" height="1232" loading="lazy"></a>
+          <div class="paper-text">
+            <h3><a href="https://openreview.net/forum?id=y1PaAroJDe">3. When is seeing enough? Cross-granularity evidence search with Sufficiency verification for High-resolution understanding</a></h3>
+            <p class="authors"><strong>Enqiao Lu</strong>, Muqing Jian, Yiwei Fu, Xiao Luo.</p>
+            <p class="paper-status">ICLR 2027 · Submitted · <span class="highlight-pink">Review scores: 3/3/3</span></p>
+            <p class="paper-links"><a href="https://openreview.net/forum?id=y1PaAroJDe">OpenReview</a><span class="first-author">First Author</span></p>
+          </div>
+        </article>
+        <article class="paper-box" id="logiv-scale">
+          <a class="paper-image-link" href="assets/papers/logiv-scale.webp" target="_blank" rel="noopener" aria-label="View LOGIV SCALE workshop main figure at full size"><span class="badge">ICML 2026 Workshop</span><img class="paper-figure" src="assets/papers/logiv-scale.webp" alt="LOGIV SCALE workshop framework: logic-graph inference with VAL-verification for long-horizon robotic manipulation" width="1801" height="1626" loading="lazy"></a>
+          <div class="paper-text">
+            <h3>4. LOGIV: Logic-Graph Inference with VAL-Verification for Long-Horizon Robotic Manipulation</h3>
+            <p class="paper-status highlight-pink">Accepted at ICML 2026 Workshop (SCALE).</p>
+            <p class="first-author">First Author</p>
+          </div>
+        </article>
+        <article class="patent" id="patent">
+          <span class="patent-label">Granted Patent</span>
+          <h3><a href="https://patents.google.com/patent/CN121982334B/en">5. Deepfake Detection Method, Device, and Medium Based on Vision-Language Models</a></h3>
+          <p>Zhang Xueyi, Haizhou Li, <strong>Lu Enqiao</strong>, Gao Sihan, Sun Jialu, Cai Siqi.</p>
+          <p>Chinese Invention Patent · <a href="https://patents.google.com/patent/CN121982334B/en">CN121982334B</a><br>Patent No. ZL 2026 1 0450001.9 · Granted Jun. 5, 2026</p>
+        </article>
+      </section>
+      <section id="awards">
+        <h2>🎖 Honors and Awards</h2>
+        <ul class="awards-list">
+          <li><strong>2026</strong> Meritorious Winner (M Award), COMAP Mathematical Contest in Modeling (MCM)</li>
+          <li><strong>2026</strong> Academic Performance Scholarship, Class B (2025-2026), CUHK-Shenzhen</li>
+          <li><strong>2026</strong> Dean’s List, School of Data Science (Top 5%)</li>
+          <li><strong>2025</strong> Academic Performance Scholarship, Class B (2024-2025), CUHK-Shenzhen</li>
+          <li><strong>2025</strong> Undergraduate Research Award, URA Scholarship</li>
+          <li><strong>2025</strong> Dean’s List, School of Data Science (Top 5%)</li>
+          <li><strong>2025</strong> National Second Prize &amp; Guangdong Provincial First Prize, CUMCM</li>
+          <li><strong>2025</strong> Third Prize, GBA Information Programming Contest (Track A)</li>
+        </ul>
+      </section>
+      <section id="education">
+        <h2>📖 Educations</h2>
+        <div class="institution-row"><img class="institution-logo" src="assets/logos/cuhksz.png" alt="CUHK-Shenzhen" width="72" height="72" loading="lazy"><div><h3>The Chinese University of Hong Kong, Shenzhen (CUHK-SZ)</h3><p class="date">Sept. 2024 - June 2028 (Expected)</p><p>Undergraduate Student · Computer Science and Technology<br>School of Data Science<br><strong class="highlight-red">Cumulative GPA: 3.9/4.0 (Rank: 12/580 · Top 2%)</strong></p></div></div>
+        <div class="institution-row"><img class="institution-logo" src="assets/logos/ntu.png" alt="NTU" width="72" height="72" loading="lazy"><div><h3>Nanyang Technological University (NTU)</h3><p class="date">Aug. 2026 - Dec. 2026</p><p>Exchange Student · Singapore</p></div></div>
+      </section>
+      <section id="research">
+        <h2>💻 Research &amp; Internship Experience</h2>
+        <div class="institution-row"><img class="institution-logo" src="assets/logos/tsinghua.png" alt="Tsinghua University" width="72" height="72" loading="lazy"><div><h3>Tsinghua University</h3><p class="date">Nov. 2026 - Present · Shenzhen, China</p><p>Research Intern · Advisor: Prof. Xiu Li</p></div></div>
+        <div class="institution-row"><img class="institution-logo" src="assets/logos/nus.png" alt="NUS" width="72" height="72" loading="lazy"><div><h3>HPC-AI Lab, National University of Singapore (NUS)</h3><p class="date">Jan. 2026 - Dec. 2026 · Singapore</p><p>Research Assistant · Advisor: Prof. Yang You</p></div></div>
+        <div class="institution-row"><img class="institution-logo" src="assets/logos/astar.png" alt="A*STAR" width="72" height="72" loading="lazy"><div><h3>A*STAR, Centre for Frontier AI Research (CFAR)</h3><p class="date">Summer 2026 · Singapore</p><p>Research Intern · Mentor: Dr. Xingrui Yu</p></div></div>
+        <div class="institution-row"><img class="institution-logo" src="assets/logos/cuhksz.png" alt="CUHK-Shenzhen" width="72" height="72" loading="lazy"><div><h3>Shenzhen Key Laboratory of Cross-modal Cognitive Computing (C3 Lab), CUHK-SZ</h3><p class="date">Jun. 2025 - Dec. 2025 · Shenzhen, China</p><p>Undergraduate Research Fellow (URA) · Advisor: Prof. Haizhou Li</p></div></div>
+      </section>
+      <footer><p>© 2026 Enqiao Lu · <a href="mailto:124090411@link.cuhk.edu.cn">124090411@link.cuhk.edu.cn</a></p><p class="credits">Layout inspired by <a href="https://sp4595.github.io/">Mingcong Lei</a> and <a href="https://github.com/RayeRen/acad-homepage.github.io">AcadHomepage</a>.</p></footer>
     </main>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-left">
-                    <h3>Enqiao Lu</h3>
-                    <p>"Do the hard but right thing."</p>
-                </div>
-                <div class="footer-right">
-                    <a href="mailto:124090411@link.cuhk.edu.cn" class="footer-contact">
-                        <i class="fas fa-envelope" aria-hidden="true"></i>
-                        124090411@link.cuhk.edu.cn
-                    </a>
-                    <p class="footer-phone"><i class="fas fa-phone" aria-hidden="true"></i> (+86) 159-5715-1440</p>
-                </div>
-            </div>
-            <div class="footer-bottom"><p>&copy; 2026 Enqiao Lu. All rights reserved.</p></div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  </div>
+  <div class="scroll-collie" aria-hidden="true"><img src="assets/border-collie.webp" alt="" width="80" height="80"><span class="collie-shadow"></span></div>
 </body>
 </html>

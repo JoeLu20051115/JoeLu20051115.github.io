@@ -4,6 +4,10 @@ Personal academic website for Enqiao Lu, a Computer Science and Technology under
 
 Live site: <https://joelu20051115.github.io/>
 
+December 2026 redesign follows the composition of https://sp4595.github.io/: fixed navigation, sticky profile, simple section rules, and publication main figures beside their descriptions. The pale blue background and original black-and-white border collie are intentional additions. The collie travels up/down with reading progress and hops while scrolling. Reduced-motion preferences disable hopping and smooth transitions. Mobile uses a small right-hand mascot rail so it does not cover text or contact links.
+
+All four papers use their actual manuscript/project figures. Click any figure to open the full-resolution image. No build tools or third-party runtime requests are needed. Run `python -m http.server 8796` to preview and `python tests/validate_site.py` to check content, anchors and local assets.
+
 ## Research interests
 
 - Embodied AI
@@ -18,5 +22,13 @@ Live site: <https://joelu20051115.github.io/>
 - `script.js` - navigation and scroll interactions
 - `profile.png` - profile portrait
 - `assets/Enqiao_Lu_CV.pdf` - current English CV (December 2026)
+- `assets/papers/` - main figures from the four manuscripts
+- `assets/logos/` - original institution logos
+- `assets/border-collie.webp` - original transparent mascot, generated with built-in imagegen
+- `assets/figure-provenance.json` - figure, logo, icon and mascot sources, plus the mascot prompt
+- `assets/LICENSE-acad-homepage.txt` - upstream MIT notice (Yi Ren, 2022)
+- `assets/icons/LICENSE-font-awesome.txt` - Font Awesome Free licensing
+
+Visual reference: [Mingcong Lei](https://sp4595.github.io/), based on [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io). Original reference author text, portrait and research figures are not included. Original Font Awesome Free 6.4.0 SVG icons are distributed with their license.
 
 Contact: <124090411@link.cuhk.edu.cn>

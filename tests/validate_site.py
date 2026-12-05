@@ -9,6 +9,11 @@ class SiteParser(HTMLParser):
         super().__init__()
         self.ids = set()
         self.hash_links = []
+        self.images = []
+        self.text = []
+
+    def handle_data(self, data):
+        self.text.append(data)
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
@@ -17,6 +22,8 @@ class SiteParser(HTMLParser):
         href = values.get("href", "")
         if href.startswith("#") and href != "#":
             self.hash_links.append(href[1:])
+        if tag == "img":
+            self.images.append(values)
 
 
 def main():
@@ -81,7 +88,7 @@ def main():
         "Class B (2024-2025)",
         "Guangdong Provincial First Prize",
         "159-5715-1440",
-        "Multimodal large language models",
+        "LLM/MLLM",
         "assets/Enqiao_Lu_CV.pdf",
     )
     forbidden = (
@@ -108,8 +115,11 @@ def main():
     )
     mojibake = ("锛", "鈫", "闄嗘", "馃", "銆")
 
+    parser = SiteParser()
+    parser.feed(html)
+    searchable = html + "\n" + "".join(parser.text)
     for text in required:
-        if text not in html:
+        if text not in searchable:
             errors.append(f"required text missing: {text}")
     for text in forbidden:
         if text in combined:
@@ -118,11 +128,21 @@ def main():
         if text in combined:
             errors.append(f"mojibake remains: {text}")
 
-    parser = SiteParser()
-    parser.feed(html)
     for target in parser.hash_links:
         if target not in parser.ids:
             errors.append(f"navigation target missing: #{target}")
+
+    paper_images = [im for im in parser.images if im.get("class") == "paper-figure"]
+    if len(paper_images) != 4:
+        errors.append("each of the four papers must have its own main figure")
+    for im in parser.images:
+        src = im.get("src", "").split("?")[0]
+        if src.startswith(("http:", "https:")):
+            errors.append(f"image must be hosted locally: {src}")
+        elif not (ROOT / src).is_file():
+            errors.append(f"missing image: {src}")
+        if "alt" not in im:
+            errors.append(f"missing image alternative: {src}")
 
     if not files["cv"].read_bytes().startswith(b"%PDF"):
         errors.append("CV asset is not a PDF")
