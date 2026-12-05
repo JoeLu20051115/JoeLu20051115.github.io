@@ -28,11 +28,11 @@ main{min-width:0;padding-top:14px}main>section{scroll-margin-top:0}
 .news-list{margin-top:0;margin-bottom:9px}.news-year{font-style:italic;margin-right:5px}
 .paper-box{display:flex;flex-direction:column;align-items:stretch;gap:36px;padding:72px 0 35px;border-bottom:1px solid var(--rule)}
 .paper-image-link{position:relative;display:block;order:2;width:100%;min-width:0;background:white;box-shadow:3px 3px 6px #b7c2d0;line-height:0}.paper-image-link:hover{box-shadow:3px 3px 8px #91a3b9}
-.paper-figure{width:100%;height:auto;background:#fff}.badge{position:absolute;z-index:1;top:-22px;left:0;background:#00369f;color:white;font-size:12px;font-weight:400;padding:2px 15px;line-height:1.5}
+.paper-figure,.patent-figure{display:block;width:100%;height:auto;background:#fff}.badge{position:absolute;z-index:1;top:-22px;left:0;background:#00369f;color:white;font-size:12px;font-weight:400;padding:2px 15px;line-height:1.5}
 #logiv-scale .paper-image-link{width:min(80%,560px);align-self:center}
 .paper-text{order:1;min-width:0}.paper-text h3{font-size:15px;line-height:1.5;margin:0 0 14px}.paper-text p{margin-bottom:12px}.paper-text p:last-child{margin-bottom:0}.authors{line-height:1.5}.paper-status{font-size:14px}
 .paper-links{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 8px}.paper-links a{color:var(--light-blue)}.first-author{font-size:12px;color:#737f8c;font-style:italic;margin-left:3px}.press-link{font-size:14px}
-.patent{padding:27px 0 12px}.patent-label{font-size:12px;display:inline-block;background:#e5edf6;padding:3px 10px;margin-bottom:10px;color:#405c78}.patent h3{line-height:1.5}.patent p{margin-bottom:10px}
+.patent{padding:27px 0 12px}.patent .paper-image-link{margin-top:22px}.patent-label{font-size:12px;display:inline-block;background:#e5edf6;padding:3px 10px;margin-bottom:10px;color:#405c78}.patent h3{line-height:1.5}.patent p{margin-bottom:10px}
 .awards-list{margin:0;padding-left:29px}.awards-list strong{margin-right:7px}
 .institution-row{display:flex;gap:22px;align-items:center;padding:16px 0}.institution-logo{width:72px;height:72px;object-fit:contain;flex:none}.institution-row h3{margin:0 0 4px;line-height:1.5}.institution-row p{margin:0}.date{color:#7a828b;font-size:13px;font-style:italic;margin-bottom:3px!important}
 footer{font-size:12px;color:#7c8792;border-top:1px solid var(--rule);margin-top:34px;padding:20px 0 30px}footer p{margin:0 0 5px}.credits{font-size:11px}.credits a{color:inherit}
